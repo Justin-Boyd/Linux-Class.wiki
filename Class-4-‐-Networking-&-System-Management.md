@@ -44,9 +44,9 @@
 ## route
 
 * Displays the routing table and is also used to define a static path in the table
-• The destination is typically the general address of the subnet, which is determined by the gateway.
-• Genmask must be applied to the destination.
-• There are two flags:
+* The destination is typically the general address of the subnet, which is determined by the gateway.
+* Genmask must be applied to the destination.
+* There are two flags:
 * * U = Route is up.
 * * G = The specified gateway is in use.
 
