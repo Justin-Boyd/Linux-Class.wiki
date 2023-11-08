@@ -104,7 +104,7 @@ backup_files="/home/"
 # Backup destination path
 dest="/tmp"
 
-# Create variable for the start/end time
+# Create variable for the start time
 now=$(date +"%H:%M:%S")
 
 # Create archive filename
@@ -124,5 +124,9 @@ tar -czPvf $dest/$archive_file $backup_files
 
 # Print the end status message
 echo "Backup finished"
+
+# Create variable for the start/end time
+now=$(date +"%H:%M:%S")
+
 echo Script end time:  "$now"
 ```
