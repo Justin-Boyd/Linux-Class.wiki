@@ -104,7 +104,8 @@ done
 # (diff -c -lt 2) checks if there are more than two characters different than
 # the output.
 if [[ $(diff "$varPath" "$tmpPath" | wc -c) -lt 2 ]]
-	then echo "The files in the WWW/html folder have not changed."
+then 
+        echo "The files in the WWW/html folder have not changed."
 else
         echo "The files in the WWW/html folder have changed."
         echo "The following are the files that have changed:"
