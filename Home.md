@@ -9,6 +9,7 @@
 * Class 7: Host Security: WIP
 * Class 8: Network Security: https://create.kahoot.it/details/68de4bba-7a26-4033-a9ca-6aa0cb0e784c
 * Final Exam Review: https://kahoot.it/challenge/?quiz-id=4c0fb1bb-8855-492d-94b2-119f4f91579f&single-player=true
+* Additional Exam Review: https://create.kahoot.it/share/linux-security-full/4d324f68-aa0e-46a3-833b-07a064c3245b
 
 # Allow root user to ssh to Debian system
 
