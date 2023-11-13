@@ -22,3 +22,21 @@
 # Additional Links
 
 * Cool Facts - https://www.omgubuntu.co.uk/2018/08/interesting-facts-about-linux
+
+# ISOs
+
+[Debian](https://www.debian.org/)
+
+[Ubuntu](https://ubuntu.com/)
+
+[Kali](https://www.kali.org/)
+
+[Windows 10](https://www.microsoft.com/en-us/software-download/windows10)
+
+[Windows 11](https://www.microsoft.com/en-us/software-download/windows11)
+
+[Windows Server 2016](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2016)
+
+[Windows Server 2019](https://www.microsoft.com/en-us/evalcenter/download-windows-server-2019)
+
+[Windows Server 2022](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2022)
