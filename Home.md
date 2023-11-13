@@ -25,6 +25,10 @@
 
 # ISOs
 
+[Virtualbox](https://www.virtualbox.org/)
+
+[Ventoy](https://www.ventoy.net/en/index.html)
+
 [Debian](https://www.debian.org/)
 
 [Ubuntu](https://ubuntu.com/)
